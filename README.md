@@ -1,6 +1,6 @@
 # Michael Ochoa
 
-Cybersecurity Analyst at Triple Point Security, working inside a Microsoft 365 GCC High environment supporting DoD contractors under CMMC and NIST SP 800-171. Starting the Master of Information and Cybersecurity program at UC Berkeley in Fall 2026.
+Cybersecurity Analyst working inside a Microsoft 365 GCC High environment supporting DoD contractors under CMMC and NIST SP 800-171. Starting the Master of Information and Cybersecurity program at UC Berkeley in Fall 2026.
 
 Day to day, I work across Microsoft Defender XDR, Intune, and Entra ID: phishing triage, endpoint compliance, and vulnerability management in a compliance-scoped tenant. The three projects below are the automated, public versions of that work: what a repeatable pipeline looks like for the same decisions I make manually every week.
 
